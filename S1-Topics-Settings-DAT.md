@@ -19,3 +19,8 @@ Payload:
 ```C++
 RedfishService::requestRoutesNetworkProtocol(App)
 ```
+
+NTP update 流程:
+``` Flow
+bmcweb:::RedfishService::requestRoutesNetworkProtocol(App) -> phosphor-time-manager:::Manager::onSettingsChanged()
+```
