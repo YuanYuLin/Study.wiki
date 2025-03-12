@@ -1,5 +1,5 @@
-# 1. [Settings](S1-Topics-Settings)
-## *  [Date and time](S1-Topics-Settings-DAT)
+> [Settings](S1-Topics-Settings)
+>> [Date and time](S1-Topics-Settings-DAT)
 # 2. [Security and access](S1-Topics-SAA)
 # 3. [Logs](S1-Topics-Logs)
 # 4. [Hardware Status](S1-Topics-HS)
