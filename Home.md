@@ -1,6 +1,6 @@
 # [Build Environment](Section-1-Build-Environment)
 # Settings
-### [Date and time](S1-Topics-Settings-DAT)
+## [Date and time](S1-Topics-Settings-DAT)
 # Security and access
 # Logs
 # Hardware Status
