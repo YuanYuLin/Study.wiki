@@ -1,4 +1,3 @@
-Questions:
 > Q. Yocto repository and tested version.
 
 A. Version : scarthgap(5.0).
