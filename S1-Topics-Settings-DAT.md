@@ -11,10 +11,10 @@ Page Event - Page OnLoad:
 ```mermaid
 sequenceDiagram
     User->>WebGui: PageOnLoad
-    WebGui->>+RedfishService: Get /redfish/v1/Managers/bmc
-    RedfishService-->>-WebGui: requestRoutesManager(App)
-    WebGui->>+RedfishService: Get /redfish/v1/Managers/bmc/NetworkProtocol
-    RedfishService-->>-WebGui: requestRoutesNetworkProtocol(App)
+    WebGui->>+bmcweb.RedfishService: Get /redfish/v1/Managers/bmc
+    bmcweb.RedfishService-->>-WebGui: requestRoutesManager(App)
+    WebGui->>+bmcweb.RedfishService: Get /redfish/v1/Managers/bmc/NetworkProtocol
+    bmcweb.RedfishService-->>-WebGui: requestRoutesNetworkProtocol(App)
     WebGui->>User: PageRender
 ```
 
@@ -34,10 +34,13 @@ void onSettingsChanged()
 ```mermaid
 sequenceDiagram
     User->>WebGui: Click Save Settings
-    WebGui->>RedfishService: Patch /redfish/v1/Managers/bmc/NetworkProtocol
-    Note over WebGui,RedfishService: JSON Payload:<br/>{"NTP":{<br/>"ProtocolEnabled":true,<br/>"NTPServers":["clock.stdtime.gov.tw"]<br/>}}
-    RedfishService->>DBUS: requestRoutesNetworkProtocol(App)
-    Note over RedfishService,DBUS: async_method_call(<br/>"xyz.openbmc_project.Settings",<br/>"/xyz/openbmc_project/time/sync_method",<br/>"org.freedesktop.DBus.Properties",<br/>"Set",<br/>"xyz.openbmc_project.Time.Synchronization",<br/>"TimeSyncMethod"<br/>)
-    DBUS->>Manager: onSettingsChanged()
+    WebGui->>bmcweb.RedfishService: Patch /redfish/v1/Managers/bmc/NetworkProtocol
+    Note over WebGui,bmcweb.RedfishService: JSON Payload:<br/>{"NTP":{<br/>"ProtocolEnabled":true,<br/>"NTPServers":["clock.stdtime.gov.tw"]<br/>}}
+    bmcweb.RedfishService->>DBUS: requestRoutesNetworkProtocol(App)
+    Note over bmcweb.RedfishService,DBUS: async_method_call(<br/>"xyz.openbmc_project.Settings",<br/>"/xyz/openbmc_project/time/sync_method",<br/>"org.freedesktop.DBus.Properties",<br/>"Set",<br/>"xyz.openbmc_project.Time.Synchronization",<br/>"TimeSyncMethod"<br/>)
+    DBUS->>phosphor-time-manager.Manager: onSettingsChanged()
+    phosphor-time-manager.Manager->>+DBUS: updateNtpSetting()
+    Note over phosphor-time-manager.Manager,DBUS: new_method_call(<br/>"org.freedesktop.timedate1",<br/>"/org/freedesktop/timedate1",<br/>"org.freedesktop.timedate1",<br/>"SetNTP"<br/>)
+    DBUS-->>-systemd.timedated: method_set_ntp()
 ```
 
