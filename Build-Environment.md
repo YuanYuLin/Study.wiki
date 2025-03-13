@@ -19,7 +19,7 @@ cd <working dir>/Study/obmc
 ```bash
  source setup
 ```
-```
+```output
 Target machine must be specified. Use one of:
 
 plat_rpi1
@@ -29,4 +29,13 @@ plat_ast2600
 ```bash
 source setup plat_rpi1 <working dir>/build_plat_rpi1_20250313
 ```
+```output
+Machine plat_rpi1 found in meta-abc/meta-rpi1
+Common targets are:
+     obmc-phosphor-image
+```
 
+6. build
+```bash
+bitbake obmc-phosphor-image
+```
