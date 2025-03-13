@@ -1,6 +1,7 @@
-# [Build Environment](Build-Environment)
+### [Build Environment](Build-Environment)[A]
+***
 # Settings
-## * [Date and time](Settings-‐-Data-and-time)
+## * [Date and time](Settings-‐-Data-and-time)[A]
 ## * [Network](Settings-‐-Network)
 ## * [Power restore policy](Settings-‐-Power-restore-policy)
 # Security and access
@@ -25,4 +26,6 @@
 ## * [Server power operations](Logs-‐-Server-power-operations)
 ## * [Virtual Media](Logs-‐-Virtual-Media)
 # Resource Management
-# [Q & A](Q-&-A)
+## * [Power](Resource-Management---Power)
+***
+### [Q & A](Q-&-A)
