@@ -1,4 +1,4 @@
-# [Build Environment](Section-1-Build-Environment)
+# [Build Environment](Build-Environment)
 # Settings
 ## * [Date and time](Settings-‐-Data-and-time)
 ## * [Network](Settings-‐-Network)
