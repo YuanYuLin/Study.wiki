@@ -25,4 +25,4 @@
 ## * [Server power operations](Logs-‐-Server-power-operations)
 ## * [Virtual Media](Logs-‐-Virtual-Media)
 # Resource Management
-# [Q & A](Q-A)
+# [Q & A](Q-&-A)
