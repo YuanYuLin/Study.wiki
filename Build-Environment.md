@@ -48,3 +48,26 @@ Common targets are:
 ```bash
 bitbake obmc-phosphor-image
 ```
+
+
+***
+Software Requirement:\
+TFTP Server with build server
+For RaspberryPi
+```bash
+cp tmp/deploy/images/plat_*/fitImage-obmc-phosphor-initramfs-plat_*.bin /srv/tftp/fitimage.ast2600
+cp tmp/deploy/images/plat_*/obmc-phosphor-image-plat_*.rootfs.squashfs-xz /srv/tftp/rootfs.squashfs.ast2600
+```
+```u-boot
+tftp 0x5000000 fitimage.rpi
+bootm 0x5000000
+```
+For AST2600
+```bash
+cp tmp/deploy/images/plat_*/fitImage-obmc-phosphor-initramfs-plat_*.bin /srv/tftp/fitimage.rpi1
+cp tmp/deploy/images/plat_*/obmc-phosphor-image-plat_*.rootfs.squashfs-xz /srv/tftp/rootfs.squashfs.rpi1
+```
+```u-boot
+tftp 0x83000000 fitimage.ast2600
+bootm 0x83000000
+```
