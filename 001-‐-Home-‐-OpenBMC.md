@@ -2,7 +2,7 @@
 ***
 # Settings
 ## * [Date and time](Settings-‐-Data-and-time)[A]
-## * [Network](Settings-‐-Network)
+## * [Network](Settings-‐-Network)[B]
 ## * [Power restore policy](Settings-‐-Power-restore-policy)
 # Security and access
 ## * [Sessions](Security-and-access-‐-Sessions)
@@ -17,14 +17,14 @@
 ## * [Inventory and LEDs](Hardware-Status-‐-Inventory-and-LEDs)
 ## * [Sensors](Hardware-Status-‐-Sensors)
 # Operations
-## * [Factory reset](Logs-‐-Factory-reset)
-## * [Factory reset](Logs-‐-KVM)
-## * [Key clear](Logs-‐-Key-clear)
-## * [Firmware](Logs-‐-Firmware)
-## * [Reboot BMC](Logs-‐-Reboot-BMC)
-## * [SOL console](Logs-‐-SOL-console)
-## * [Server power operations](Logs-‐-Server-power-operations)
-## * [Virtual Media](Logs-‐-Virtual-Media)
+## * [Factory reset](Operations-‐-Factory-reset)
+## * [KVM](Operations-‐-KVM)
+## * [Key clear](Operations-‐-Key-clear)
+## * [Firmware](Operations-‐-Firmware)
+## * [Reboot BMC](Operations-‐-Reboot-BMC)
+## * [SOL console](Operations-‐-SOL-console)
+## * [Server power operations](Operations-‐-Server-power-operations)
+## * [Virtual Media](Operations-‐-Virtual-Media)
 # Resource Management
 ## * [Power](Resource-Management---Power)
 ***
