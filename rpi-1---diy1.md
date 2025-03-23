@@ -4,8 +4,27 @@
 Arduino, STM32F4 Discovery
 想法:
 Raspberry Pi 1連接 Arduino/STM32F4 Discovery
+SPI interface
 ```mermaid
 sequenceDiagram
     RPI1->>Arduino: SPI Master send
     Arduino->>RPI1: SPI slave send
+```
+I2C interface
+```mermaid
+sequenceDiagram
+    RPI1->>Arduino: I2C Master send
+    Arduino->>RPI1: I2C slave send
+```
+GPIO
+```mermaid
+sequenceDiagram
+    RPI1->>Arduino: GPIO output
+    Arduino->>RPI1: GPIO input
+```
+MTD
+```mermaid
+sequenceDiagram
+    RPI1->>Arduino: MTD read
+    Arduino->>RPI1: MTD write
 ```
