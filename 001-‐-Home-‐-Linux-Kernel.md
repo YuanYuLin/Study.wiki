@@ -1,4 +1,4 @@
-
+```C
 module_platform_driver(dummy_driver);
 struct bus_type platform_bus_type = {
     .name       = "platform",
@@ -13,7 +13,7 @@ struct bus_type platform_bus_type = {
     .pm     = &platform_dev_pm_ops,
 };
 EXPORT_SYMBOL_GPL(platform_bus_type);
-
+```
 ```mermaid
 stateDiagram
 [*] --> module_platform_driver:dummy_driver
