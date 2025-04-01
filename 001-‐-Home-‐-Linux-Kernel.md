@@ -30,7 +30,14 @@ state if_driver_find <<choice>>
 driver_find --> if_driver_find 
 if_driver_find  --> bus_add_driver : driver_find == true
 if_driver_find  --> [*] : driver_find == false
-bus_add_driver --> driver_add_groups
+state if_bus_add_driver <<choice>>
+bus_add_driver --> if_bus_add_driver
+if_bus_add_driver --> driver_add_groups : bus_add_driver == true
+if_bus_add_driver --> bus_remove_driver : bus_add_driver == false
+bus_remove_driver --> [*]
+driver_add_groups --> kobject_uevent : kobj, KOBJ_ADD
+kobject_uevent --> deferred_probe_extend_timeout
+deferred_probe_extend_timeout --> [*]
 
 module_driver --> dummy_driver_exit:dummy_driver
 dummy_driver_exit --> platform_driver_unregister
