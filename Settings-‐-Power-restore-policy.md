@@ -1,3 +1,7 @@
+```
+webui-vue -- tmp/work/all-openbmc-linux/webui-vue/1.0+gitAUTOINC+0f6147ca25-r1/git/src
+bmcweb -- tmp/work/armv7ahf-vfpv4d16-openbmc-linux-gnueabi/bmcweb/1.0+gitAUTOINC+28f4b387a0-r0/git
+```
 ```mermaid
 classDiagram
 note for RedfishService "bmcweb"
