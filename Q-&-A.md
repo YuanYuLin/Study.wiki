@@ -18,5 +18,6 @@ A.
 > Q. 在raspberry 開機過程發現:
 [FAILED] Failed to start Enable Lin…ace events in the boot loader.
 See 'systemctl status trace-enable.service' for details.
+
 A. 可參考./meta-phosphor/recipes-phosphor/trace-enable/trace-enable.bb
    可從/sys/kernel/debug/tracing/available_events知道目前支援那些事件.
