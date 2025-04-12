@@ -20,7 +20,7 @@
 ## * [Factory reset](Operations-‐-Factory-reset)
 ## * [KVM](Operations-‐-KVM)
 ## * [Key clear](Operations-‐-Key-clear)
-## * [Firmware](Operations-‐-Firmware)
+## * [Firmware](Operations-‐-Firmware)[B]
 ## * [Reboot BMC](Operations-‐-Reboot-BMC)
 ## * [SOL console](Operations-‐-SOL-console)
 ## * [Server power operations](Operations-‐-Server-power-operations)
