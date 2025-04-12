@@ -3,7 +3,7 @@
 # Settings
 ## * [Date and time](Settings-‐-Data-and-time)[A]
 ## * [Network](Settings-‐-Network)[B]
-## * [Power restore policy](Settings-‐-Power-restore-policy)
+## * [Power restore policy](Settings-‐-Power-restore-policy)[A]
 # Security and access
 ## * [Sessions](Security-and-access-‐-Sessions)
 ## * [LDAP](Security-and-access-‐-LDAP)
