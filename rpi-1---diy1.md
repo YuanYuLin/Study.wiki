@@ -6,6 +6,10 @@
 - STM32F4 Discovery(Zephyr)
 - AST2600 SSP(Zephyr)
 
+> booting firmware for raspberry pi
+- [firmwares](https://github.com/raspberrypi/firmware/tree/master/boot)
+- [Config.txt](https://github.com/Evilpaul/RPi-config?tab=readme-ov-file)
+
 > 想法:
 - Raspberry Pi 1連接 Arduino/STM32F4 Discovery
 ---
