@@ -21,3 +21,6 @@ See 'systemctl status trace-enable.service' for details.
 
 A. 可參考./meta-phosphor/recipes-phosphor/trace-enable/trace-enable.bb
    可從/sys/kernel/debug/tracing/available_events知道目前支援那些事件.
+
+> Q. 當obmc-phosphor-image建立MTD image時, 會使用到的bbclass
+A. meta-phosphor/classes/image_types_phosphor.bbclass
