@@ -28,7 +28,9 @@
 # Resource Management
 ## * [Power](Resource-Management---Power)
 ***
-### [Q & A](Q-&-A)
+# Others
+## * [Image Layout](Others-Image-Layout)
+## * [Q & A](Q-&-A)
 ***
 # 土炮
 ## * [raspberry pi 1](rpi-1---diy1)
