@@ -40,21 +40,23 @@ sequenceDiagram
 Virtual BMC
 ```mermaid
 block-beta
-    columns 3
-    A[["Virtual BMC(RPI + x86_64)"]]:3
-	RPI space x86_64
-	RPI --"Remote PowerOn/Off"--> x86_64
+        columns 3
+	R1["RPI"] blockArrowId1<["Remote PowerOn/Off"]>(x) X1["x86_64"]
+        R2["RPI"] blockArrowId2<["Remote KVM"]>(x) X2["QEMU"]
 ```
+> Remote Power On/Off:
+- GPIO: Power button
+- GPIO: Power Reset
 ```mermaid
 block-beta
     columns 3
     block:group1:1
-        RPI
+        columns 1
+        RPI["OBMC RPI"]
     end
     block:group3:1
         columns 2
-        Container KVM
-        OS["OBMC Linux"]:2
-        x86_64:2
+        Container QEMU
+        x86_64["OBMC x86_64"]:2
     end    
 ```
