@@ -37,3 +37,24 @@ sequenceDiagram
     RPI1->>Arduino: MTD read
     Arduino->>RPI1: MTD write
 ```
+Virtual BMC
+```mermaid
+block-beta
+    columns 3
+    A[["Virtual BMC(RPI + x86_64)"]]:3
+	RPI space x86_64
+	RPI --"Remote PowerOn/Off"--> x86_64
+```
+```mermaid
+block-beta
+    columns 3
+    block:group1:1
+        RPI
+    end
+    block:group3:1
+        columns 2
+        Container KVM
+        OS["OBMC Linux"]:2
+        x86_64:2
+    end    
+```
