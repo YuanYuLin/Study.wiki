@@ -1,4 +1,6 @@
 ## Power supplies:
+##List PSUs
+/redfish/v1/Chassis/{}/PowerSubsystem/PowerSupplies/{}
 ### getPowerSupplyState():
     getProperty(<service>, <objPath>, "xyz.openbmc_project.Inventory.Item", "Present")
 ### getPowerSupplyHealth():
