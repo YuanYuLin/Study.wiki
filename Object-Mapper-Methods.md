@@ -1,4 +1,5 @@
 busctl introspect xyz.openbmc_project.ObjectMapper /xyz/openbmc_project/object_mapper
+```
 NAME                                TYPE      SIGNATURE RESULT/VALUE FLAGS
 org.freedesktop.DBus.Introspectable interface -         -            -
 .Introspect                         method    -         s            -
@@ -17,7 +18,7 @@ xyz.openbmc_project.ObjectMapper    interface -         -            -
 .GetObject                          method    sas       a{sas}       -
 .GetSubTree                         method    sias      a{sa{sas}}   -
 .GetSubTreePaths                    method    sias      as           -
-
+```
 busctl call xyz.openbmc_project.ObjectMapper /xyz/openbmc_project/object_mapper xyz.openbmc_project.ObjectMapper GetObject sas 'object path' ['interface']
 
 busctl call xyz.openbmc_project.ObjectMapper /xyz/openbmc_project/object_mapper xyz.openbmc_project.ObjectMapper GetSubTree sias 'object path' depth ['interface']
