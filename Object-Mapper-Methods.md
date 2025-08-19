@@ -19,8 +19,9 @@ xyz.openbmc_project.ObjectMapper    interface -         -            -
 .GetSubTree                         method    sias      a{sa{sas}}   -
 .GetSubTreePaths                    method    sias      as           -
 ```
-busctl call xyz.openbmc_project.ObjectMapper /xyz/openbmc_project/object_mapper xyz.openbmc_project.ObjectMapper GetObject sas 'object path' ['interface']
 
 busctl call xyz.openbmc_project.ObjectMapper /xyz/openbmc_project/object_mapper xyz.openbmc_project.ObjectMapper GetSubTree sias 'object path' depth ['interface']
 
 busctl call xyz.openbmc_project.ObjectMapper /xyz/openbmc_project/object_mapper xyz.openbmc_project.ObjectMapper GetSubTreePaths sias 'object path' depth ['interface']
+
+busctl call xyz.openbmc_project.ObjectMapper /xyz/openbmc_project/object_mapper xyz.openbmc_project.ObjectMapper GetObject sas 'object path' ['interface']
