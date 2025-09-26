@@ -37,3 +37,12 @@ meta-common --* meta-plat_rpi2b
 meta-plat_rpi2b --* meta-plat_rpi2b_pmc
 meta-common --* meta-plat_x86_64
 ```
+System Hierarchy
+```mermaid
+block
+  columns 5
+  2["OpenBMC"]:1 meta_phosphor:4
+  1["LinuxSystem"]:1 meta:1 meta_oe:1 meta_networking:1 meta_python:1
+ style 1 fill:#939,stroke:#333,stroke-width:4px
+ style 2 fill:#939,stroke:#333,stroke-width:4px
+```
