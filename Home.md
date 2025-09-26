@@ -3,4 +3,4 @@ Welcome to the Study wiki!
 
 > [OpenBmc](001-‐-Home-‐-OpenBMC)
 
-> [OE-Yocto](001---Home---Yocto)
+> [OE-Yocto](001-‐-Home-‐-Yocto)
