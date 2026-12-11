@@ -4,11 +4,11 @@
 cd <working dir>
 git clone https://github.com/YuanYuLin/Study.git
 cd Study
-````
+```
 
-2. Execute obmc.sh to fetch openbmc
+2. Execute obmc-2.18.0.sh to fetch openbmc
 ```bash
-./obmc.sh`
+./obmc-2.18.0.sh
 ```
 
 3. Change to "Study/obmc"
@@ -55,17 +55,17 @@ Software Requirement:\
 TFTP Server with build server
 For RaspberryPi
 ```bash
-cp tmp/deploy/images/plat_*/fitImage-obmc-phosphor-initramfs-plat_*.bin /srv/tftp/fitimage.ast2600
-cp tmp/deploy/images/plat_*/obmc-phosphor-image-plat_*.rootfs.squashfs-xz /srv/tftp/rootfs.squashfs.ast2600
+cp tmp/deploy/images/plat_*/fitImage-obmc-phosphor-initramfs-plat_*.bin /srv/tftp/fitimage.rpi1
+cp tmp/deploy/images/plat_*/obmc-phosphor-image-plat_*.rootfs.squashfs-xz /srv/tftp/rootfs.squashfs.rpi1
 ```
 ```u-boot
-tftp 0x5000000 fitimage.rpi
+tftp 0x5000000 fitimage.rpi1
 bootm 0x5000000
 ```
 For AST2600
 ```bash
-cp tmp/deploy/images/plat_*/fitImage-obmc-phosphor-initramfs-plat_*.bin /srv/tftp/fitimage.rpi1
-cp tmp/deploy/images/plat_*/obmc-phosphor-image-plat_*.rootfs.squashfs-xz /srv/tftp/rootfs.squashfs.rpi1
+cp tmp/deploy/images/plat_*/fitImage-obmc-phosphor-initramfs-plat_*.bin /srv/tftp/fitimage.ast2600
+cp tmp/deploy/images/plat_*/obmc-phosphor-image-plat_*.rootfs.squashfs-xz /srv/tftp/rootfs.squashfs.ast2600
 ```
 ```u-boot
 tftp 0x83000000 fitimage.ast2600
